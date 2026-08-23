@@ -1,7 +1,11 @@
-Here is the text formatted in Markdown, mimicking the structure and style of the original source material (using bolding, bullet points, and clear spacing):
+**Biography:  Significant People in History (or more recently)**
 
-***
+To help you learn about well-known people, here is a list of people from all walks of life that have made a significant contribution to humanity, or people who are or have been in the public eye for one reason or another. When thinking about biography, it is often helpful to consider categories of people – for example, entertainers, scientists, writers or politicians, to name a few.
+Using the following list, choose 4 names and look them up on the Internet. Then write approximately half a page of notes (minimum) for each person. You can include photos of the people as well. This exercise is designed to give you a feel for the extraordinary range of interesting people that we may consider, many of whom have become household names, as well as to practice note taking and summary writing.
 
+Linus Torvalds
+
+---
 **Film or TV Review**
 
 **Task:** Choose a film or TV series you particularly like and write a review. Try to compare the film with similar movies you may have seen.
@@ -28,6 +32,23 @@ Here is the text formatted in Markdown, mimicking the structure and style of the
 
 ## Weapons
 
+Weapons is a horror film with an interweaving character narrative and has themes of concealed social ills reeking havoc on the community.  In middle-upper suburbia somewhere in America, a whole class of children, bar one, goes missing.  We follow various characters trying to understand how this could happen.
+
+Most of the characters are well rounded having both good and bad, there are two exceptions who are shown with no redeeming qualities. James is only shown in full grip of drug addiction and Gladys as the bad guy. But they all seem realistic, with the well rounded characters transferring authenticity to them.  Costumes add to all characters with Gladys's being a standout.  Giving her an unsettling alien feeling; portrayed by the wig, clothes and style of high fashion from another era.
+*introduce what and who. Then explain them
+good and bad what, bad guy - villain, but - however, well rounded used twice, alien unsettling feeling rearrange*
+
+The cinematography has two main styles; groups of people, sharing the same experience, usually at the beginning and end to tie everyone together; tight tracking of characters, giving their point of view.  Gladys is different in this regard, who we only get glimpses of her from other characters point of view as we follow each: making her mysterious.
+
+There are many themes in weapons, all of the issues are important not only as social commentary, also for giving a feeling there is alot of threat around and you need to keep vigilant.  The main theme is inter-generational inequity, the subtext of the conflict with the protagonists.  Gladys drains the parents of Alex and when that is not enough, drains the children of Alex's entire class room.  Others are; caring tendencies being punished by systems, Justine (the teacher)  disciplined for hugging a distressed child; community breakdown and household isolation, no one had come to Alex's house otherwise would have seen something was very wrong; blaming someone, Justine was victimised because it was a simple answer and she was vulnerable; bulling, the children version of blaming someone.  With a list like this it could come across as preachy, but it adds a texture of menace to a bright nice looking place.
+*did not get across inter-generational inequity or how it was portrayed. example for community breakdown I did not read what was written*
+
+It is a well crafted film, where everything is placed and has meaning. 
+*needed to explain what I meant*
+---
+
+*Notes*
+
 Horror
 
 Characters
@@ -39,8 +60,8 @@ The narrative of Pulp Fiction and the themes of social ills of IT
 Theme
 - The older generation taking from the next generation and then the current generation
 Sub-theme
-- Bullying
-- Blaming a target because they standout for unrelated reasons, evidence dose not matter
+- Blaming a target because they standout for unrelated reasons, evidence dose not matter: bulling for adults
+- Bullying: children and their peers
 - Community break, household isolation
 - Caring tendencies punished by systems
 - Everyone is messed up is some way
@@ -75,9 +96,3 @@ They were all well done, suited the characters and a contemporary setting.  Glad
 
 Makeup
 Film sets, backlots
-
-Weapons is a horror film with an interweaving character narrative and has themes of concealed social ills reeking havoc on the community.  In middle-upper suburbia somewhere in America, I whole class of children, bar one, goes missing.  We follow various characters trying to understand how this could happen.
-
-Most of the characters are well rounded having both good and bad, there are two exceptions who are shown with no redeeming qualities. James is only shown in full grip of drug addiction and Gladys as the bad guy. But they all seem realistic, with the well rounded characters transferring authenticity to them.
-
-Gladys, who is mysterious because we only get glimpses of her from all the other characters point of view as we follow each, and unsettling alien portrayed by the wig, clothes and style of high fashion from another era
