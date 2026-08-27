@@ -4,7 +4,19 @@ To help you learn about well-known people, here is a list of people from all wal
 Using the following list, choose 4 names and look them up on the Internet. Then write approximately half a page of notes (minimum) for each person. You can include photos of the people as well. This exercise is designed to give you a feel for the extraordinary range of interesting people that we may consider, many of whom have become household names, as well as to practice note taking and summary writing.
 
 Linus Torvalds
+https://en.wikipedia.org/wiki/Linus_Torvalds
+Finland
+Linux developed on MINIX a clone of UNIX to be affordable.
+Unix was an operating system for servers, workstations and main frames.  Linux is a clone of it.
+- Contributed to open source and free libre open source software movements.  Software made in this style 
+Introduced to GNU Project, Richard Stallman worked on, and taken along to one of his talks, this and pressure from other contributors, changed original licence(which forbade commercial use) to Stallman's GNU General Public License version 2 (GPLv2) for Linux.  Steeped in FLOSS
+Code of Conflict swapped for Code of Conduct 2018, apologised for his behavior of personal attacks in maintaining Linux, calling them "unprofessional and uncalled for" taking a month off to work on his issues.
 
+Linux
+https://en.wikipedia.org/wiki/Linux
+
+
+Git version control
 ---
 **Film or TV Review**
 
