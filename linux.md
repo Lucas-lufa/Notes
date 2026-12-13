@@ -1,3 +1,9 @@
+# Driver
+
+## macbook pro 11,1
+
+
+
 # file encoding
 https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1702770
 
@@ -8,7 +14,7 @@ need to add entry to fstab - file system table
 located /etc/fatab
 syntax - device directory type options dump fsck
 Each option is separated by white space, if one of these options has options they are separated by commas (,).
- Device can be identified by it path dev/sd<a to z> or Universally Unique Identifier (UUID)
+ Device can be identified by it path dev/sd /<a to z> or Universally Unique Identifier (UUID)
  Directory the mount point in the operating system.
  Type what file system is being used, in this case b-tree file system (BTRFS). Can let the computer guess by putting auto.
  Options there are file system dependent and independent options. Can have multiple options separated by commas.
